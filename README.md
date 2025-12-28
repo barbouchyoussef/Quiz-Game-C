@@ -3,6 +3,17 @@
 [![Language](https://img.shields.io/badge/language-C-blue)](https://www.gnu.org/software/gcc/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+## Game
+
+![Main Menu](screenshots/menu.png)  
+_Main menu screen_
+
+![Gameplay](screenshots/gameplay.png)  
+_During gameplay_
+
+![Final Score](screenshots/score.png)  
+_End of game showing the score_
+
 ## Description
 
 A console-based Quiz game implemented in C.  
@@ -30,14 +41,3 @@ This project demonstrates:
 - Warm-up questions to unlock the game
 - Score tracking and high score persistence
 - Feedback for correct/incorrect answers
-
-## Screenshots
-
-![Main Menu](screenshots/menu.png)  
-_Main menu screen_
-
-![Gameplay](screenshots/gameplay.png)  
-_During gameplay_
-
-![Final Score](screenshots/score.png)  
-_End of game showing the score_
